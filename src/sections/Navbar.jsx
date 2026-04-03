@@ -2,6 +2,7 @@ import React, { useRef, useState } from "react";
 import { socials } from "../constants/constants.js";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { Link } from "react-scroll";
 
 const Navbar = () => {
 	const navRef = useRef(null);
@@ -86,9 +87,13 @@ const Navbar = () => {
 							<div
 								key={index}
 								ref={(el) => (linkRefs.current[index] = el)}>
-								<a className=" transition-all duration-300 cursor-pointer hover:text-white">
+								<Link to={`${section}`}
+								smooth={true}
+								duration={1500}
+								offset={0}
+								className=" transition-all duration-300 cursor-pointer hover:text-white">
 									{section}
-								</a>
+								</Link>
 							</div>
 						),
 					)}
