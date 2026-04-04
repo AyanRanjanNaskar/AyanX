@@ -1,7 +1,9 @@
 import React, { useRef } from 'react'
+import { AnimatedTextLines } from '../components/AnimatedTextLines';
 
 const Hero = () => {
   const contextRef = useRef(null);
+  const aboutText = "I help brands and startuos gain an unfair advantage through premium result driven webs/apps";
   return (
     <section id='home' className='flex flex-col justify-end min-h-screen'>
       <div ref={contextRef}>
@@ -11,16 +13,16 @@ const Hero = () => {
               404 No Bugs Found
             </p>
             <div className='px-10'>
-              <h1 className='flex flex-col flex-wrap gap-12 text-black uppercase banner-text-responsive sm:gap-16 md:block'>Ayan.Dev</h1>
+              <h1 className='flex flex-col flex-wrap gap-12 mb-2.5 text-black uppercase banner-text-responsive sm:gap-16 md:block'>Ayan Zen</h1>
             </div>
 
           </div>
         </div>
 
         <div className='relative px-10 text-black'>
-          <div className='absolute inset-x-0 border-t-2'/>
+          <div className='absolute inset-x-0  border-t-2'/>
           <div className='py-12 sm:py-16 text-end'>
-            <p className='font-light uppercase value-text-responsive'></p>
+            <AnimatedTextLines className='font-light uppercase value-text-responsive' text={aboutText}/>
           </div>
         </div>
       </div>
